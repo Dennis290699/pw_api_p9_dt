@@ -1,4 +1,4 @@
-package uce.edu.web.api.concesionario.interfaces;
+package uce.edu.web.api.concesionario.application.representation;
 
 public class Link {
     public String rel;

@@ -15,6 +15,7 @@ import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
 import jakarta.ws.rs.core.UriInfo;
 import uce.edu.web.api.concesionario.application.VehiculoService;
+import uce.edu.web.api.concesionario.application.representation.VehiculoRepresentation;
 import uce.edu.web.api.concesionario.domain.Vehiculo;
 import org.jboss.logging.Logger;
 
